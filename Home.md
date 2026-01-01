@@ -34,11 +34,35 @@ Here are the most common hardware components of a robot system:
 
 
 ## Software
+The software stack is what makes the hardware components above do something more than being piles of distilled metal and plastic. 
 
 ### Low level control - dumb robot
+Here [Control Theory](https://en.wikipedia.org/wiki/Control_theory) and Electronics come into play. 
+
+#### Embedded Systems
+This is the main code running on the microcontrollers mentioned above. It's typically written in C/C++ and handles the lowest level of control. It's the code that sends a certin PWM signal to a servo or a motor to make it rotate to a certain angle or speed. 
+
+This code can be written on the bare metal of the microcontroller or on top of an RTOS like [Zephyr](https://www.zephyrproject.org/) or [FreeRTOS](https://www.freertos.org/). 
+
+#### Simple behaviours 
+By using control algorithms like eg. [PID controllers](https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller) together with the embedded systems components we can make the robot perform "simple" tasks like moving to a certain GPS coordinate, follow a line or pick up an object. 
+
+This is typically written in higher level languages like Python or C++ and runs on the compute power component mentioned above. A widely used framework to structure this type of code is [Robot Operating System (ROS)](https://www.ros.org/). 
+
 
 ### Autonomous operations - make the dumb robot smart 
+When you have the low level control in place, you can start to make the robot perform "smart" tasks by combining the low level controls mentioned above. By using [State Machine](https://en.wikipedia.org/wiki/Finite-state_machine) and [Behaviour Trees](https://en.wikipedia.org/wiki/Behavior_tree_(artificial_intelligence,_robotics_and_control)). 
+
+Here's an example of a state machine for a fruit picking robot:
+```
+Apple detected --> Determine that apple is within reach --> Raise arm to apple's position --> Close gripper --> Move arm to storage position --> Open gripper --> Verify that apple is inside storage location 
+```
 
 ### Backend piping - Ensure the data flows as expected
+How do you make sure that the data flows as expected? If this is not in place, your robot will not be more than a demo stunt. 
+
+Examples on the embedded level are RTOSes mentioned above. For the autonomous operations a common solution is to use ROS, in my opinion it can sometimes be bloatware. There are well functioning solutions in the web world like [Kuberetes](https://kubernetes.io/), [Docker](https://www.docker.com/) and [Golang](https://golang.org/). 
+
 
 # Future of robotics
+Robotics is in a paradig shift. Thanks to recent advances in generative AI, computers can now understand complex scenarios that were previously only possible for humans. However, this is far away from the only bottle neck of robotics. There are very few robot bodies that work well in the real world. But thanks to the advances in robot hardware, robust and durable "Volvos of robotics" are entering the market. 
