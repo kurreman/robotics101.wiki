@@ -7,7 +7,7 @@ The best way to learn anything as an engineer is to do. Simply follow this tip a
 > [!TIP]
 > [Fuck around and find out](https://x.com/rogerskaer/status/1576025818182332416?s=20)
 
-So how do you follow this advice right now? Go to the [Get_Started page](Get_Started.md) on my wiki and go for it.
+So how do you follow this advice right now? Go to the [Get_Started page](Get_Started) on my wiki and go for it.
 
 # Good principles to follow 
 

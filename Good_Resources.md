@@ -9,7 +9,7 @@ These are some good reads, I'll add more as I find them.
 - [Cyrill Stachniss](https://www.youtube.com/@CyrillStachniss)
 
 # LinkedIn Profiles 
-Connect with these people and you'll stay in the loop. I'll add more as I find them. And also, here's an advice from one engineer to another: Never underestimate the value of networking.
+Connect with these people and you'll stay in the loop. I'll add more as I find them. And also, here's some advice from one engineer to another: Never underestimate the value of networking.
 
 
 - [Koray](https://www.linkedin.com/in/koray-amico-kulbay-281990196) 
