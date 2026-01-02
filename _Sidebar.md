@@ -2,7 +2,7 @@
 * [Intro](Intro)
 * [ROS](ROS)
 * [Good Courses](Good_Courses)
-* [Good Literatures](Good_Litterature)
+* [Good Resources](Good_Resources)
 * [Challenges](Challenges)
 * [Get Started](Get_Started)
 * [Practical Advice](Practical_Advice)
