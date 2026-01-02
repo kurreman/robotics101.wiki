@@ -3,7 +3,8 @@
 
 Here's a Wikipedia page on [robots](https://en.wikipedia.org/wiki/Robot), that's if you want the official definition. 
 
-If you ask me, who has a pretty extreme view in robotics; a robot is any programmable device that can interact with the real world. 
+> [!IMPORTANT]
+> If you ask me, who has a pretty extreme view in robotics; **Definition:** a robot is any programmable device that can interact with the real world. 
 
 This can be something advanced as a [robot dog](https://bostondynamics.com/products/spot/) or something simpler as a cell phone. Not many people would agree on the cell phone being a robot, but let me give you an example. Let's say you have a cell phone that based on outside temperature vibrates to warn you of a heatwave. This is a robot according to my definition, because it can interact with the real world. 
 

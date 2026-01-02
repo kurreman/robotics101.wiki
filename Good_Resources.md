@@ -5,6 +5,9 @@
 These are some good reads, I'll add more as I find them.
 - [Robots as a startup](https://www.boringsage.com/post/the-art-of-building-robots-in-silicon-valley-part-i-1) 
 
+# YouTube Channels 
+- [Cyrill Stachniss](https://www.youtube.com/@CyrillStachniss)
+
 # LinkedIn Profiles 
 Connect with these people and you'll stay in the loop. I'll add more as I find them. And also, here's an advice from one engineer to another: Never underestimate the value of networking.
 
